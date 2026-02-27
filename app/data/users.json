@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "username": "eugene",
+        "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+        "role": "student"
+    },
+    {
+        "id": 2,
+        "username": "master",
+        "password": "ac9689e2272427085e35b9d3e3e8bed88cb3434828b43b86fc0596cad4c6e270",
+        "role": "admin"
+    },
+    {
+        "id": 3,
+        "username": "herman",
+        "password": "bd94dcda26fccb4e68d6a31f9b5aac0b571ae266d822620e901ef7ebe3a11d4f",
+        "role": "student"
+    }
+]

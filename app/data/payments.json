@@ -1,0 +1,10 @@
+[
+    {
+        "payment_id": 1,
+        "student_id": 3,
+        "student_username": "herman",
+        "course_name": "data-science",
+        "amount_paid": 30000,
+        "date_paid": "2026-02-27"
+    }
+]
